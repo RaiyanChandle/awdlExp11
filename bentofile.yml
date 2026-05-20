@@ -1,0 +1,16 @@
+service: "service.py:TitanicClassifier"
+
+labels:
+  owner: "Raiyan"
+  project: "Titanic AutoML"
+
+include:
+  - "*.py"
+  - "best_model.pkl"
+
+python:
+  packages:
+    - pycaret
+    - pandas
+    - scikit-learn
+    - bentoml

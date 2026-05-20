@@ -14,11 +14,10 @@ clf = setup(
     data=df,
     target="Survived",
     session_id=123,
-    log_experiment=True,
-    experiment_name="titanic_automl"
+    log_experiment=False
 )
 
-# Compare all ML models automatically
+# Compare models automatically
 best_model = compare_models()
 
 # Save best model
